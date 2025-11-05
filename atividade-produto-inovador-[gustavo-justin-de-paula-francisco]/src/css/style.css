@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto Condensed", Arial, sans-serif, Helvetica;
+    font-size: 1.2rem;
+    background-color: #fff8dc;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1 {
+    width: 100%;
+    background-color: #ff7f50;
+    padding: 2rem;
+}
+
+h2 {
+    width: 100rem;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+h3 {
+    width: 50rem;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+img {
+    max-width: 50%;
+    margin: 50px;
+    border-radius: 5px;
+}
+
+a {
+    text-decoration: none;
+    color: #8a2be2;
+    padding: 1.5rem;
+}
+
+thead {
+    background-color: #f8d4a8;
+}
+
+table {
+    border: solid #000000;
+    background-color:blanchedalmond ;
+    border-spacing: 1px;
+}
+
+th {
+    border: solid #000000;
+    border-collapse: collapse;
+    width: 100%;
+    padding: 10rem;
+}
+
+td {
+    border: solid #000000;
+    border-collapse: collapse;
+    width: 100%;
+    padding: 1.1rem;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #609d9f;
+}
+
+#hero h2:first-letter {
+    color: #8a2be2;
+}
+
+h2 + p {
+    color: #4f6a6b;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+#galeria:hover {
+    transform: scale(1.05);
+    transition: all 0,3s ease;
+}
+
+a:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+button {
+    width: 120px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #5f9ea0;
+    color: #00ffff;
+}
+
+#galeria {
+    background-color: #ffe4c4;
+    border-radius: 10px;
+    margin: 5px;
+    box-shadow: 20px;
+}
+
+#especificações {
+    background-color: #ffe4c4;
+    border-radius: 10px;
+}
+
+#comprar {
+    background-color: #ffe4c4;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+main > #hero{
+    background-color: #ffe4c4;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+aside {
+    background-color: #eaaf99;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+form {
+    margin: 20px;
+}
+
+footer {
+    background-color: #ff7f50;
+}
+
+header {
+    background-color: #eaaf99;
+    background: linear-gradient(200);
+    
+}
+
+table {
+    padding: 10px;
+    margin: 10px;
+}
+
+.botao {
+    color: #1e2323;
+}
+
+button:hover {
+    opacity: 0.8;
+}
